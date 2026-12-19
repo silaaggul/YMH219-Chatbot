@@ -116,11 +116,8 @@ Testler sahte HTTP yanıtlarıyla çalışır; gerçek Groq API'ye bağlanmaz ve
 
 ## Ekran Görüntüleri
 
-> Uygulama çalışırken alınan ekran görüntüleri `docs/ekran-goruntuleri/` klasöründedir.
+![Uploading Ekran Resmi 2026-12-19 22.07.01.jpeg…]()
 
-![Sohbet ekranı](docs/ekran-goruntuleri/ekran1-sohbet.png)
-
-![Hata mesajı / geçmişi kaydetme](docs/ekran-goruntuleri/ekran2-hata-veya-kayit.png)
 
 ## Bilinen Sınırlamalar / Geliştirme Notları
 
