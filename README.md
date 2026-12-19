@@ -11,7 +11,7 @@ Model, **GroqCloud API**'si (OpenAI uyumlu, bulut tabanlı) üzerinden kullanıl
 kurmak gerekmez**, yalnızca internet bağlantısı ve ücretsiz bir Groq API anahtarı yeterlidir.
 
 Odak noktaları: servise HTTP isteği göndermek, konuşma geçmişini tutarak bağlamı korumak ve sohbet
-mantığını arayüzden ayrı bir servis sınıfında (`ChatServisi`) kapsüllemektir
+mantığını arayüzden ayrı bir servis sınıfında (`ChatServisi`) kapsüllemektir.
 
 **LLM tercihi:** GroqCloud API (bulut). API anahtarı kaynak kodda **bulunmaz**; önce arayüzdeki maskeli alandan,
 boşsa `GROQ_API_KEY` ortam değişkeninden okunur (aşağıya bakın).
