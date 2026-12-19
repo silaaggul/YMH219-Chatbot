@@ -1,6 +1,6 @@
 # YMH219-Chatbot — LLM ile Sohbet Botu
 
-Nesne Tabanlı Programlama (YMH 219) ek uygulama ödevi.
+Nesne Tabanlı Programlama (YMH 219) ek uygulama ödevi
 
   **Öğrenci:** Sıla Ağgül **Öğrenci No:** 250541020
 
