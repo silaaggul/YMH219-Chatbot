@@ -2,7 +2,7 @@
 
 Nesne Tabanlı Programlama (YMH 219) ek uygulama ödevi.
 
-  **Öğrenci:** Sıla Ağgül· **Öğrenci No:** 250541020
+  **Öğrenci:** Sıla Ağgül **Öğrenci No:** 250541020
 
 ## Proje Amacı
 
