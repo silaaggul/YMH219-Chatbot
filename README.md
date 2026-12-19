@@ -119,6 +119,10 @@ Testler sahte HTTP yanıtlarıyla çalışır; gerçek Groq API'ye bağlanmaz ve
 ![Uploading Ekran Resmi 2026-12-19 22.07.01.jpeg…]()
 
 
+<img width="1625" height="1323" alt="Ekran Resmi 2026-12-19 21 24 57" src="https://github.com/user-attachments/assets/5ba14d0e-d5ce-4734-9fc9-fd0a5cef3291" />
+
+
+
 ## Bilinen Sınırlamalar / Geliştirme Notları
 
 - Yanıt, model tamamlandıktan sonra tek parça gösterilir (akış / "yazıyormuş gibi" gösterim yok).
