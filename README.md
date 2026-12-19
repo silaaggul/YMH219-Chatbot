@@ -2,7 +2,7 @@
 
 Nesne Tabanlı Programlama (YMH 219) ek uygulama ödevi.
 
-**Öğrenci:** `ADINIZ SOYADINIZ` · **Öğrenci No:** `ÖĞRENCİ NUMARANIZ`
+  **Öğrenci:** Sıla Ağgül· **Öğrenci No:** `ÖĞRENCİ NUMARANIZ`
 
 ## Proje Amacı
 
