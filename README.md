@@ -115,8 +115,8 @@ Testler sahte HTTP yanıtlarıyla çalışır; gerçek Groq API'ye bağlanmaz ve
   - **Geçmişi temizleme** (düğme, menü veya `/temizle` komutu)
 
 ## Ekran Görüntüleri
+<img width="1623" height="1335" alt="Ekran Resmi 2026-12-19 22 07 01" src="https://github.com/user-attachments/assets/971127c7-154c-43a8-a906-6bdf1df4210b" />
 
-![Uploading Ekran Resmi 2026-12-19 22.07.01.jpeg…]()
 
 
 <img width="1625" height="1323" alt="Ekran Resmi 2026-12-19 21 24 57" src="https://github.com/user-attachments/assets/5ba14d0e-d5ce-4734-9fc9-fd0a5cef3291" />
